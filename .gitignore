@@ -42,3 +42,14 @@ nifi-conf-backup/
 
 # Local Docker configuration
 docker-compose.yml
+# Local recovery backups - never upload
+/recovery/
+
+# Archived scripts
+/spark/archive/
+
+# Spark generated output: keep only the CSV result
+/data/processed/*
+!/data/processed/duration_mismatches_914/
+/data/processed/duration_mismatches_914/*
+!/data/processed/duration_mismatches_914/*.csv
